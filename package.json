@@ -1,0 +1,42 @@
+{
+  "name": "jrdeveloper",
+  "version": "1.0.0",
+  "description": "AI Junior Developer Assistant — CLI tool that reads Azure DevOps work items, plans via OpenRouter LLM, and executes with your approval",
+  "main": "dist/index.js",
+  "bin": {
+    "jr": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "jest"
+  },
+  "keywords": [
+    "ai",
+    "developer",
+    "assistant",
+    "azure-devops",
+    "openrouter"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "azure-devops-node-api": "^14.1.0",
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.7",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1",
+    "simple-git": "^3.27.0"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^8.2.10",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^22.13.4",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.6",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  }
+}
